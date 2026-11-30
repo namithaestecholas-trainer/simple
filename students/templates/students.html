@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+
+    <style>
+        body {
+            background-color: #e3f2fd;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 150px;
+        }
+
+        h1 {
+            color: #1565c0;
+            font-size: 40px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 60%;
+            margin: auto;
+            box-shadow: 0 4px 10px #999;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome {{names}}</h1>
+    {% if marks > 25 %}
+    <h1> Pass</h1>
+    {%else%}
+    <h1> Fail</h1>
+    {% endif %}
+</body>
+</html>

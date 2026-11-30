@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <img src="{% static 'images/cat.jpg' %}" alt="">
+    <div class="container">
+        <h1>Welcome {{ teacher_name }}</h1>
+
+        <p>Course: {{ course }}</p>
+
+        <p>Total Students: {{ total_students }}</p>
+        <p>{{name}}</p>
+    </div>
+
+</body>
+</html>
